@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task01</title>
+</head>
+<body>
+<form action="" method="GET" class="form">
+    <div class="form-example">
+        <label for="name">Enter your name: </label>
+        <input type="text" name="name" id="name" required />
+    </div>
+    <div class="form-example">
+        <button type="button" onclick="sendName()" id="btnSubmit">Submit</button>
+    </div>
+</form>
+
+
+
+<script>
+    function sendName(){
+        const nameSended = document.getElementById('name').value;
+        const nameURL = 'task01.php?name=' + encodeURI(nameSended);
+        fetch(nameURL)
+        .then(data => data.json())
+            .then(data => {
+            alert('Nom reçu du serveur : ' + data.name)
+        })
+            .catch(error => {
+                alert("Une erreur est survenue lors de l'appel : " + error.message);
+            });
+    }
+</script>
+</body>
+</html>

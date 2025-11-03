@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+#menu{
+    display: grid;
+    grid-template-columns: 5fr 1fr;
+    align-items: center;
+    list-style: none;
+}
+
+body {
+    background-color: darkgrey;
+    color: black;
+    line-height: 1.6;
+}
+
+.box{
+    border: 2px solid black;
+    border-radius: 10px;
+    margin: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+    background-color: white;
+}
+.content{
+    justify-content: center;
+    display: flex;
+}
+main{
+    width: 80%
+}
+aside{
+    width: 20%
+}

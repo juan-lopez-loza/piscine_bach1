@@ -1,0 +1,132 @@
+@media (max-width: 767px){
+    .body{
+        display: flex;
+        flex-direction: column;
+    }
+    .blue{
+        background-color: #67B3DD;
+        height: 200px;
+        margin: 10px;
+    }
+
+    .green{
+        background-color: #9EE062;
+        height: 200px;
+        margin: 10px;
+    }
+
+    .yellow{
+        background-color: #FEDF6B;
+        height: 200px;
+        margin: 10px;
+    }
+    .red{
+        background-color: #FC302D;
+        height: 200px;
+        margin: 10px;
+    }
+    article:nth-child(n+3) {
+        display: none;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .body{
+        display: flex;
+        flex-direction: column;
+    }
+    .blue{
+        background-color: #67B3DD;
+        width: 50%;
+        height: 100px;
+        margin: 10px;
+    }
+
+    .green{
+        background-color: #9EE062;
+        height: 200px;
+        margin: 10px;
+    }
+    .parent{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .item{
+        flex: 1 0 40%;
+    }
+    .yellow{
+        background-color: #FEDF6B;
+        height: 200px;
+        width: 50%;
+        margin: 10px;
+    }
+    .purple{
+        background-color: #6B2683;
+        height: 200px;
+        width: 50%;
+        margin: 10px;
+    }
+    .red{
+        background-color: #FC302D;
+        height: 100px;
+        margin: 10px;
+    }
+    article:nth-child(-n+4) {
+        display: block;
+    }
+    article:nth-child(n+5) {
+        display: none;
+    }
+}
+
+@media (min-width: 1024px) {
+    .body{
+        display: flex;
+        flex-direction: column;
+    }
+    .blue{
+        background-color: #67B3DD;
+        width: 50%;
+        height: 100px;
+        margin: 10px;
+    }
+
+    .green{
+        background-color: #9EE062;
+        height: 200px;
+        margin: 10px;
+    }
+    .parent{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .item{
+        flex: 1 0 25%;
+    }
+    .yellow{
+        background-color: #FEDF6B;
+        height: 200px;
+        width: 50%;
+        margin: 10px;
+    }
+    .purple{
+        background-color: #6B2683;
+        height: 200px;
+        width: 50%;
+        margin: 10px;
+    }
+    .pink{
+        background-color: pink;
+        height: 200px;
+        width: 50%;
+        margin: 10px;
+    }
+    .red{
+        background-color: #FC302D;
+        height: 100px;
+        margin: 10px;
+    }
+    article:nth-child(-n+6) {
+        display: block;
+    }
+}

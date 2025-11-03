@@ -1,0 +1,32 @@
+@media (max-width: 767px){
+    .body{
+        display: flex;
+        flex-direction: column;
+    }
+    .blue{
+        background-color: #67B3DD;
+        height: 200px;
+        margin: 10px;
+    }
+
+    .green{
+        background-color: #9EE062;
+        height: 200px;
+        margin: 10px;
+    }
+
+    .yellow{
+        background-color: #FEDF6B;
+        height: 200px;
+        margin: 10px;
+    }
+    .red{
+        background-color: #FC302D;
+        height: 200px;
+        margin: 10px;
+    }
+}
+
+article:nth-child(n+3) {
+    display: none;
+}

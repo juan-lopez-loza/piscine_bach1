@@ -1,0 +1,56 @@
+{
+  "users": {
+    "info": {
+      "name": "lopez loza",
+      "first-name": "juan",
+      "email": "test@gmail.com",
+      "phone-number": "072983492384",
+      "img": "https://avatars.githubusercontent.com/u/146118419?v=4"
+    }
+
+  },
+  "experiences": {
+      "stages": [
+        {"name": "stage third", "description":  "it was good", "date-start": "10-20-2000", "date-end": "10-20-2001"},
+        {"name": "stage third", "description":  "it was good", "date-start": "10-20-2000", "date-end": "10-20-2001"}
+      ],
+    "work-experience": {
+      "jobs": [
+        {"name": "summer job", "description":  "it was good", "date-start": "10-20-2000", "date-end": "10-20-2001"},
+        {"name": "stage third", "description":  "it was good", "date-start": "10-20-2000", "date-end": "10-20-2001"}
+
+      ],
+      "benevola": [
+        {"name": "red cross", "description": "it was hard", "date-start": "10-20-2000", "date-end": "10-20-2001"},
+        {"name": "stage third", "description":  "it was good", "date-start": "10-20-2000", "date-end": "10-20-2001"}
+      ]
+    }
+  },
+  "educations": {
+    "schools": [
+      {"name": "jules-ferry", "city": "cannes", "categorie": "lycée"},
+      {"name": "jules-ferry", "city": "cannes", "categorie": "lycée"},
+      {"name": "jules-ferry", "city": "cannes", "categorie": "lycée"},
+      {"name": "jules-ferry", "city": "cannes", "categorie": "lycée"}
+    ],
+    "degrees": [
+      {"name": "bac"},
+      {"name": "bac"},
+      {"name": "bac"}
+    ]
+  },
+  "skills": {
+    "language": [
+      {"name": "python", "lvl": 2},
+      {"name": "javascript", "lvl": 2}
+    ],
+    "discipline": [
+      {"name": "Code", "lvl": 5},
+      {"name": "Animation", "lvl": 5},
+      {"name": "Design", "lvl": 5}
+    ],
+    "tools": [
+      {"name": "react", "lvl": 3}
+    ]
+  }
+}

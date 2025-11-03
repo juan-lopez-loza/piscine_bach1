@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodingPedia</title>
+    <link rel="stylesheet" href="codingpedia.css">
+</head>
+
+<body>
+
+<header class="box">
+    <h1>Welcome to CodingPedia!</h1>
+
+    <nav>
+        <ul>
+            <li><a href=index.html>Index</a></li>
+            <li><a href="php.html">PHP</a></li>
+            <li><a href="sql.html">SQL</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<main class="box">
+    <p>
+        CodingPedia is a collective encyclopedia project on the Internet aiming to be universal and multi-lingual which functions as a wiki.<br>
+        CodingPedia has for goal to offer freely reusable objective and verifiable content that anyone can modify and improve.
+    </p>
+    <form action="" method="get" class="info-form">
+        <div class="info-form">
+            <label for="firstname">Enter your First name:</label>
+            <input type="text" name="firstname" id="firstname" required />
+        </div>
+        <div class="info-form">
+            <label for="lastname">Enter your Last name:</label>
+            <input type="text" name="lastname" id="lastname" required />
+        </div>
+        <div class="info-form">
+            <label for="email">Enter your Email:</label>
+            <input type="email" name="email" id="email" required />
+        </div>
+        <div class="info-form">
+            <label for="age">Enter your age:</label>
+            <input type="number" name="age" id="age" max="99" min="3" />
+        </div>
+        <div class="info-form">
+            <label  for="phone-number">Enter your Phone Number:</label>
+            <input type="tel" name="phone-number" id="phone-number" minlength="10" maxlength="10" />
+        </div>
+        <fieldset>
+            <legend>Select your sex:</legend>
+
+            <div>
+                <input type="radio" id="male" name="sex" value="male" checked />
+                <label for="male">Male</label>
+            </div>
+
+            <div>
+                <input type="radio" id="female" name="sex" value="female" />
+                <label for="female">Female</label>
+            </div>
+        </fieldset>
+        <div class="info-form">
+            <label for="hair-color">Choice your hair Color:</label>
+            <input type="color" name="hair-color" id="hair-color" value="e66465"/>
+        </div>
+        <div class="info-form">
+            <label for="date">Choice your Birth date:</label>
+            <input type="date" name="date" id="date" required/>
+        </div>
+        <div class="info-form">
+            <label for="technology">Choice your technology:</label>
+            <select name="technology" id="technology">
+                <option value="php">PHP</option>
+                <option value="sql">SQL</option>
+            </select>
+        </div>
+        <div class="info-form">
+            <label for="question">Ask question:</label>
+            <textarea name="question" id="question" cols="30" rows="10" required ></textarea>
+        </div>
+        <div class="info-form">
+            <input type="submit" value="Submit!" />
+        </div>
+    </form>
+</main>
+
+
+<aside class="box">
+    <p>Hi, my name is Juan im 18 years old and im actually sutying in Epitech and I live in Nice.</p>
+</aside>
+
+
+<footer class="box">
+    <address>
+        Juan Lopez Loza 44 Boulevard Napoléon III 07 67 01 92 80
+    </address>
+</footer>
+
+</body>
+
+</html>

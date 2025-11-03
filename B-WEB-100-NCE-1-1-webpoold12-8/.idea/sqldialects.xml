@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/day12/task01.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task02.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task03.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task04.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task05.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task06.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task07.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task08.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task09.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task10.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task11.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task12.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task13.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task14.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task15.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task16.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task17.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task18.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/day12/task19.sql" dialect="SQLite" />
+  </component>
+</project>

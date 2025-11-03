@@ -1,0 +1,19 @@
+RewriteEngine On
+
+# ROUTE BACKEND
+RewriteRule ^selector$ portfolio_selector.html [L]
+RewriteRule ^editor$ portfolio_edit.html [L]
+RewriteRule ^editor_save$ backend/edit.php [L]
+RewriteRule ^remove$ backend/remove.php [L]
+RewriteRule ^view_get$ backend/view.php [L]
+RewriteRule ^update$ backend/update.php [L]
+
+# ROUTE WEB
+RewriteRule ^editor$ portfolio_edit.html [L]
+RewriteRule ^view$ index.html [L]
+RewriteRule ^photo/(.*)$ upload/$1 [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^(.*)$ /portfolio_selector.html [L,R=301]

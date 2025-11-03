@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+body {
+    background-color: darkgrey;
+    color: white;
+    line-height: 1.6;
+}
+
+.box{
+    border: 2px solid black;
+    margin: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+}

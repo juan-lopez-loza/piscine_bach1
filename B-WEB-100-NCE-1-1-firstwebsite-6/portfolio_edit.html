@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio editor</title>
+
+    <link rel="stylesheet" href="frontend_edit_page/style/style.css">
+    <script src="frontend_edit_page/script_edit/scroll-animation.js"></script>
+    <script  src="frontend_edit_page/script_edit/form_animation_system.js"></script>
+    <script src="frontend_edit_page/script_edit/form_submit.js"></script>
+    <script src="frontend_edit_page/script_edit/form_edit.js"></script>
+</head>
+<body>
+    <section id="main">
+        <h1>Portfolio editor</h1>
+    </section>
+
+    <div class="line-break"></div>
+    <form id="form_portfolio">
+        <fieldset id="about">
+            <h2>About</h2>
+            <div class="line-break"></div>
+            <div class="input-section reveal">
+                <label for="name">Name:</label>
+                <input id="name" type="text" required>
+            </div>
+            <div class="input-section reveal">
+                <label for="first-name">Last-name:</label>
+                <input type="text" id="first-name" required>
+            </div>
+            <div class="input-section reveal">
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="input-section reveal">
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" required>
+            </div>
+            <div class="input-section reveal">
+                <label for="photo">Photo/Image:</label>
+                <input type="file" id="photo" required>
+            </div>
+        </fieldset>
+
+        <div class="line-break"></div>
+
+        <fieldset id="experience">
+            <h2 class="reveal">Experience</h2>
+            <div class="line-break"></div>
+
+            <div class="input-section">
+                <h2 class="reveal">Stage</h2>
+                <div id="div_stage">
+
+                </div>
+                <button type="button" onclick="add_input('stage', 'div_stage')" class="reveal">+</button>
+            </div>
+            <div class="input-section">
+                <h2 class="reveal">Job</h2>
+                <div id="div_jobs">
+
+                </div>
+                <button type="button" onclick="add_input('job', 'div_jobs')" class="reveal">+</button>
+            </div>
+            <div class="input-section">
+                <h2 class="reveal">Volunteer work</h2>
+                <div id="div_benevola">
+
+                </div>
+                <button type="button" onclick="add_input('volunteer work', 'div_benevola')" class="reveal">+</button>
+            </div>
+        </fieldset>
+
+        <div class="line-break"></div>
+
+        <fieldset id="educations">
+            <h2 class="reveal">Educations</h2>
+            <div class="line-break"></div>
+
+            <div class="input-section">
+                <h2 class="reveal">School</h2>
+                <div id="div_schools">
+                </div>
+                <button type="button" onclick="add_input_school('div_schools')" class="reveal">+</button>
+            </div>
+            <div class="input-section">
+                <h2 class="reveal">Degree</h2>
+                <div id="div_degrees">
+
+                </div>
+                <button type="button" onclick="add_degree('div_degrees')" class="reveal">+</button>
+            </div>
+        </fieldset>
+
+        <div class="line-break"></div>
+
+        <fieldset id="skills">
+            <h2 class="reveal">Skills</h2>
+            <div class="line-break"></div>
+            <div class="input-section">
+                <h2 class="reveal">Language</h2>
+                <div id="div_language">
+                </div>
+                <button type="button" onclick="add_skill('language', 'div_language')" class="reveal">+</button>
+            </div>
+            <div class="input-section">
+                <h2 class="reveal">Discipline</h2>
+                <div id="div_discipline">
+
+                </div>
+                <button type="button" onclick="add_skill('discipline', 'div_discipline')" class="reveal">+</button>
+            </div>
+            <div class="input-section">
+                <h2 class="reveal">Tools</h2>
+                <div id="div_tools">
+
+                    </div>
+                <button type="button" onclick="add_skill('tools', 'div_tools')" class="reveal">+</button>
+            </div>
+        </fieldset>
+
+        <div class="line-break"></div>
+        <div class="vertical-align">
+            <button type="submit" id="submitBtn">Submit Portfolio</button>
+        </div>
+    </form>
+</body>
+<footer>&copy; 2025 - Site web développé par Thomas & Juan. Tous droits réservés.</footer>
+</html>

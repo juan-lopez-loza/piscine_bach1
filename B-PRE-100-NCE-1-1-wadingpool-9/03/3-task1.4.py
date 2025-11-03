@@ -1,0 +1,1 @@
+print("Using one line of code, print from the 5th to the 10th character of this string."[4:10])

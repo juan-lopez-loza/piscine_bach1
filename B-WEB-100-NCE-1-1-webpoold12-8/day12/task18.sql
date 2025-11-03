@@ -1,0 +1,1 @@
+DELETE FROM movies WHERE STRFTIME('%Y', release_date) == '1990';

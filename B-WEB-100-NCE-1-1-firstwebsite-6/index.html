@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Portfolio</title>
+    <link rel="stylesheet" href="frontend-main-page/style/design.css">
+    <script src="frontend-main-page/script/request.js" type="module"></script>
+    <link rel="icon" href="">
+</head>
+<body>
+<div id="preloader">
+    <p class="loading-text">Loading...</p>
+</div>
+<!-- <div id = "background-effect">
+    <img class = "background" src = "frontend-main-page/style/images/background.png" alt = "Background">
+</div> -->
+
+
+<section id="menu" >
+    <ul id="button-menu">
+        <li class="btn hide"><a href="#main">Top</a></li>
+        <li class="btn"><a href="#about">About</a></li>
+        <li class="btn"><a href="#experience">Experiences</a></li>
+        <li class="btn hide"><a href="#educations">Educations</a></li>
+        <li class="btn hide"><a href="#skills">Skills</a></li>
+    </ul>
+</section>
+
+<section id="btn-selector">
+    <a href="selector">
+        <button class="btn-selector">View all portfolios</button>
+    </a>
+</section>
+
+<section id="main">
+    <img class="img-name smaller" src="frontend-main-page/style/title.png">
+</section>
+
+<div class="line-break"></div>
+<section id="about">
+    <h2>About</h2>
+    <div class="about-container">
+            <div class="about-box reveal" id ="info-perso">
+               <h3>Personal Information</h3>
+            </div>
+    </div>
+</section>
+
+<div class="line-break"></div>
+
+<section id="experience">
+    <h2>Experience</h2>
+    <div class="experience-container">
+        <div class="experience-box reveal" id ="stage-box">
+            <h3>Stages</h3>
+        </div>
+        <div class="experience-box reveal" id ="work-box">
+            <h3>Work Experience</h3>
+        </div>
+        <div class="experience-box reveal" id ="volunteer-box">
+            <h3>Volunteer Work</h3>
+        </div>
+    </div>
+</section>
+
+<div class="line-break"></div>
+
+<section id="educations">
+    <h2>Education</h2>
+    <div class="education-container">
+        <div class="education-box reveal" id ="school-box">
+            <h3>School</h3>
+        </div>
+        <div class="education-box reveal" id ="degree-box">
+            <h3>Degrees</h3>
+        </div>
+    </div>
+</section>
+
+<div class="line-break"></div>
+
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+        <div class="skills-box reveal" id ="language-box">
+            <h3>Languages</h3>
+        </div>
+        <div class="skills-box reveal" id ="discipline-box">
+            <h3>Discipline</h3>
+        </div>
+        <div class="skills-box reveal" id ="tools-box">
+            <h3>Tools</h3>
+        </div>
+    </div>
+</section>
+
+<footer>&copy; 2025 - Site web développé par Thomas & Juan. Tous droits réservés.</footer>
+
+</body>
+</html>
+
+<script src="frontend-main-page/animation/pre-loader.js"></script>
+<script src="frontend-main-page/animation/scroll-animation.js"></script>

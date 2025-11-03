@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task03</title>
+</head>
+<body>
+<table>
+    <thead>
+    <tr>
+        <th scope="col-1">country-code</th>
+        <th scope="col-2">name</th>
+    </tr>
+    </thead>
+    <tbody id="country-data"></tbody>
+</table>
+<script>
+    fetch("countries.json")
+        .then(response => response.json())
+        .then(response =>{
+            for (const key of Object.keys(response)) {
+                const newRow = document.createElement('tr');
+
+                const keyCell = document.createElement('td');
+                keyCell.textContent = key;
+                newRow.appendChild(keyCell)
+
+                const respCell = document.createElement('td');
+                respCell.textContent = response[key];
+                newRow.appendChild(respCell)
+            }
+        })
+</script>
+</body>
+</html>
